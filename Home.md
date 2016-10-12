@@ -12,7 +12,8 @@ We use a lightweight highlevel class diagramming approach using UML to represent
 
 The our development platform will consist of:
 
-* Ruby on Rails for the primary CI/CD software
+* Ruby on Rails for the primary CI/CD system
+* MongoDB for CI/CD system database, since we will be storing primarily text data.
 * Docker and Docker swarm for the build and deployment tools
 * Docker Hub or Docker Trusted Registry as the image repository
 
