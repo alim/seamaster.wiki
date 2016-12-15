@@ -15,5 +15,6 @@ The our development platform will consist of:
 * Ruby on Rails for the primary CI/CD system
 * MongoDB for CI/CD system database, since we will be storing primarily text data.
 * Docker and Docker swarm for the build and deployment tools
-* Docker Hub or Docker Trusted Registry as the image repository
+* Docker Hub or Docker Trusted Registry as the image repository 
+* Code Climate will be used for checking code quality. Our project is [here]( https://codeclimate.com/github/alim/seamaster)
 
