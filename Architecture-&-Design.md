@@ -1,6 +1,8 @@
-This document is our evolving design notes for the Seamaster project. 
+This document is our evolving architecture and design notes for the Seamaster project. 
 
 # Usecases
+
+The simple high-level uses-cases are shown in the diagram below. We focus a very simple set to support an easy to use and configure CI/CD (Continuous Integration/Continuous Deployment) pipeline.
 
 ![Usecase Diagram](https://github.com/alim/seamaster/blob/design/design/usecases.png)
 
