@@ -8,6 +8,12 @@ The simple high-level uses-cases are shown in the diagram below. We focus a very
 
 # Architecture
 
-The architecture relies on a single container holding our Seamaster application and a couple of Docker tools. We use the Docker client and Docker-compose tools to communicate with a Docker host or Swarm cluster. These tools are used to build and run Docker containers that represent the different CI/CD pipeline stages. The pipeline containers handle all the environment dependencies and tools for each stage. After execution the containers are removed.
+The architecture relies on a single container holding our Seamaster application and the Docker API. We use the Docker API to communicate with a Docker host or Swarm cluster. These tools are used to build and run Docker containers that represent the different CI/CD pipeline stages. The pipeline containers handle all the environment dependencies and tools for each stage. After execution the containers are removed.
 
 ![Architecture](https://github.com/alim/seamaster/blob/design/design/architecture.png)
+
+# Class
+
+The high-level for the project is shown below:
+
+![Class Design Diagram](https://github.com/alim/seamaster/blob/master/design/class_design.png)
